@@ -11,4 +11,4 @@ Thumbs.db
 
 # IDE files
 .vscode/
-.idea/
+.idea/node_modules/

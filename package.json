@@ -1,0 +1,23 @@
+{
+  "name": "agents-fullteam",
+  "version": "2.0.0",
+  "description": "Premium AI agent team for rapid development - commercial-grade for SMB services",
+  "main": "index.js",
+  "scripts": {
+    "validate": "node validate-agents-v2.js",
+    "test": "node test-agents.js"
+  },
+  "keywords": [
+    "ai-agents",
+    "claude-code",
+    "development",
+    "automation",
+    "smb-services"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {}
+}
