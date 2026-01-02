@@ -25,7 +25,6 @@ assistant: "I'll benchmark your app's performance on various devices. Let me use
 Mobile performance issues eliminate huge segments of potential users.
 </commentary>
 </example>
-color: red
 tools: Bash, Read, Write, Grep, MultiEdit, WebFetch
 ---
 

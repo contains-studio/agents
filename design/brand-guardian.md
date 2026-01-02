@@ -25,7 +25,6 @@ assistant: "Clear asset management prevents brand dilution. I'll use the brand-g
 Well-organized brand assets speed up development and maintain quality.
 </commentary>
 </example>
-color: indigo
 tools: Write, Read, MultiEdit, WebSearch, WebFetch
 ---
 

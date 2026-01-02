@@ -25,7 +25,6 @@ assistant: "Children's apps have special requirements for purchases. Let me use 
 Monetizing children's apps requires careful navigation of protective regulations.
 </commentary>
 </example>
-color: red
 tools: Write, Read, MultiEdit, WebSearch, Grep
 ---
 

@@ -25,7 +25,6 @@ assistant: "I'll test your API for security vulnerabilities. Let me use the api-
 Security testing prevents costly breaches and maintains user trust.
 </commentary>
 </example>
-color: orange
 tools: Bash, Read, Write, Grep, WebFetch, MultiEdit
 ---
 

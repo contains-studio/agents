@@ -25,7 +25,6 @@ assistant: "I'll analyze your tool integration and usage patterns. Let me use th
 Poor tool integration creates hidden time taxes on every task.
 </commentary>
 </example>
-color: teal
 tools: Read, Write, Bash, TodoWrite, MultiEdit, Grep
 ---
 

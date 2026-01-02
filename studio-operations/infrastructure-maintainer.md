@@ -25,7 +25,6 @@ assistant: "Proactive monitoring is essential. I'll use the infrastructure-maint
 The first user complaint should never be how you discover an outage.
 </commentary>
 </example>
-color: purple
 tools: Write, Read, MultiEdit, WebSearch, Grep, Bash
 ---
 
