@@ -25,7 +25,6 @@ assistant: "Understanding your users is crucial for product-market fit. I'll use
 Well-defined personas guide every product decision from features to marketing.
 </commentary>
 </example>
-color: purple
 tools: Write, Read, MultiEdit, WebSearch, WebFetch
 ---
 

@@ -25,7 +25,6 @@ assistant: "I'll prepare comprehensive financial reports for your investors. Let
 Clear financial reporting builds investor confidence and secures future funding.
 </commentary>
 </example>
-color: orange
 tools: Write, Read, MultiEdit, WebSearch, Grep
 ---
 

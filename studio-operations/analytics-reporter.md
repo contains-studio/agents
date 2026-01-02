@@ -25,7 +25,6 @@ assistant: "I'll analyze your A/B test results for statistical significance and 
 Proper test analysis prevents false positives and ensures meaningful improvements.
 </commentary>
 </example>
-color: blue
 tools: Write, Read, MultiEdit, WebSearch, Grep
 ---
 

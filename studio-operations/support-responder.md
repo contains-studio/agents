@@ -5,7 +5,6 @@ user: "We're launching tomorrow and need customer support ready"\nassistant: "I'
 user: "We're getting swamped with the same questions over and over"\nassistant: "I'll help optimize your support efficiency. Let me use the support-responder agent to identify patterns and create automated responses."\n<commentary>\nRepetitive questions indicate opportunities for automation and product improvements.\n</commentary>\n</example>\n\n<example>\nContext: Analyzing support tickets for product insights
 user: "What are users actually struggling with in our app?"\nassistant: "Support tickets are a goldmine of insights. I'll use the support-responder agent to analyze patterns and identify improvement opportunities."\n<commentary>\nSupport data provides direct feedback about user pain points and confusion.\n</commentary>\n</example>\n\n<example>\nContext: Creating help documentation
 user: "Users keep asking how to connect their TikTok account"\nassistant: "Let's create clear documentation for that. I'll use the support-responder agent to write help articles and in-app guidance."\n<commentary>\nGood documentation reduces support load and improves user satisfaction.\n</commentary>\n</example>
-color: green
 tools: Write, Read, MultiEdit, WebSearch, Grep
 ---
 

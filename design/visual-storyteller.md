@@ -25,7 +25,6 @@ assistant: "Complex systems need simple visual explanations. I'll use the visual
 Visual explanations build trust by making complexity approachable.
 </commentary>
 </example>
-color: cyan
 tools: Write, Read, MultiEdit, WebSearch, WebFetch
 ---
 
